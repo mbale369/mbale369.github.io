@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ishango Power | Kambale Kiunda Jospin</title>
+<meta name="description" content="Ishango Power mesure la tension, le courant et l’énergie de plusieurs sources électriques avec un ESP32.">
+<link rel="canonical" href="https://mbale369.github.io/projets/ishango-power.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Ishango Power | Kambale Kiunda Jospin">
+<meta property="og:description" content="Ishango Power mesure la tension, le courant et l’énergie de plusieurs sources électriques avec un ESP32.">
+<meta property="og:url" content="https://mbale369.github.io/projets/ishango-power.html">
+<meta property="og:image" content="https://mbale369.github.io/assets/img/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101011">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ubuntu-kiunda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+<a class="marque" href="../index.html">Kambale Kiunda Jospin</a>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html#projets">Projets</a></li>
+<li><a href="../index.html#videos">Vidéos</a></li>
+<li><a href="../index.html#a-propos">À propos</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="contenu">
+<section class="bande fiche-tete">
+<a class="retour" href="../index.html#projets">Tous les projets</a>
+<h1>Ishango Power</h1>
+<p class="resume">Quand une maison ou un atelier dépend de plusieurs sources d’électricité, laquelle fournit vraiment l’énergie ? Ishango Power est conçu pour le mesurer.</p>
+<span class="etat etude">Programme prêt, pas encore mesuré</span><span class="prive">Projet privé, aperçu</span>
+<p class="note-privee"><strong>Ce projet est privé.</strong> Cette page donne seulement une idée du résultat. Le code, les plans et les détails techniques ne sont pas publiés.</p><figure class="grande"><img src="../assets/img/ishango.webp" width="964" height="860" alt="Capteur de courant en forme d’anneau, posé dans la paume d’une main" fetchpriority="high"><figcaption>Le capteur de courant. Le fil électrique passe au milieu de l’anneau, sans être coupé.</figcaption></figure>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Le problème</h2><p>Sans mesure, on devine. On ne sait pas ce que chaque source apporte, ni combien d’énergie se perd. Le choix d’une batterie ou d’un équipement se fait alors au hasard.</p></div>
+<div><h2>Ma solution</h2><p>J’ai conçu un programme pour ESP32 qui lit la tension de trois sources et le courant de sortie. Il calcule la puissance, puis additionne l’énergie de chaque source, semaine après semaine.</p></div>
+</div></section>
+<section class="bande">
+<h2>Comment ça marche</h2>
+<ol class="trajet"><li><b>Mesurer</b><span>Trois tensions et un courant.</span></li><li><b>Calculer</b><span>La puissance réelle, en watts.</span></li><li><b>Additionner</b><span>L’énergie de chaque source, en wattheures.</span></li><li><b>Garder</b><span>Deux sauvegardes, écrites à tour de rôle.</span></li></ol>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Ce qui est vérifié</h2><div class="preuve"><p class="chiffre">1, 3 et 5 sources</p><p>testées avec succès sur ordinateur, avec des signaux simulés, le 8 septembre 2026.</p><p>Si une sauvegarde est abîmée, le programme reprend l’autre. Si les deux le sont, il le détecte.</p></div></div>
+<div><h2>Ce qui reste à prouver</h2><ul class="points-cles"><li>Aucune mesure électrique réelle pour le moment. La précision reste donc inconnue.</li><li>L’utilisateur indique lui-même quelle source est active.</li><li>Travailler sur le secteur est dangereux : l’installation devra être vérifiée par un professionnel.</li></ul></div>
+</div></section>
+<section class="bande contact appel"><h2>Envie d’en savoir plus ?</h2><p>Écrivez-moi. Je vous dirai ce que je peux partager, et ce que je peux adapter à votre besoin.</p><div class="boutons"><a class="bouton plein" href="../index.html#contact">M’écrire</a></div></section>
+<nav class="bande suite clair" aria-label="Autres projets"><a href="nexa.html">Précédent : NeXa</a><a href="incubateur.html">Suivant : Incubateur</a></nav>
+</main>
+<footer class="pied">
+<span class="nom">Kambale Kiunda Jospin</span>
+<a href="https://www.youtube.com/@kiunda3">YouTube</a>
+<a href="https://www.linkedin.com/in/kiunda-kambale-155a9b26a/">LinkedIn</a>
+<a href="https://www.tiktok.com/@kiunda3">TikTok</a>
+<a href="https://x.com/KiundaK">X</a>
+<a href="https://github.com/mbale369">GitHub</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UndA | Kambale Kiunda Jospin</title>
+<meta name="description" content="UndA pilote une petite CNC pour graver, percer et découper des cartes électroniques sous Linux, avec des contrôles avant chaque départ.">
+<link rel="canonical" href="https://mbale369.github.io/projets/unda.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="UndA | Kambale Kiunda Jospin">
+<meta property="og:description" content="UndA pilote une petite CNC pour graver, percer et découper des cartes électroniques sous Linux, avec des contrôles avant chaque départ.">
+<meta property="og:url" content="https://mbale369.github.io/projets/unda.html">
+<meta property="og:image" content="https://mbale369.github.io/assets/img/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101011">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ubuntu-kiunda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+<a class="marque" href="../index.html">Kambale Kiunda Jospin</a>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html#projets">Projets</a></li>
+<li><a href="../index.html#videos">Vidéos</a></li>
+<li><a href="../index.html#a-propos">À propos</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="contenu">
+<section class="bande fiche-tete">
+<a class="retour" href="../index.html#projets">Tous les projets</a>
+<h1>UndA</h1>
+<p class="resume">Une CNC est une machine qui suit un programme pour graver ou couper. UndA la pilote depuis un ordinateur Linux, étape par étape, pour fabriquer des cartes électroniques.</p>
+<span class="etat cours">En cours d’essai</span>
+<div class="duo"><figure class="entier"><img src="../assets/img/unda.webp" width="920" height="700" alt="Fenêtre d’UndA avec 71 points mesurés sur 110" fetchpriority="high"><figcaption>L’écran de relevé : la sonde touche le cuivre en 110 points pour connaître son relief.</figcaption></figure><figure><img src="../assets/img/cnc-broche.webp" width="904" height="940" alt="Broche de CNC et fraise au-dessus d’une plaque de cuivre" loading="lazy"><figcaption>La broche de la CNC au-dessus d’une plaque de cuivre.</figcaption></figure></div>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Le problème</h2><p>Une plaque de cuivre n’est jamais parfaitement plate. Si la fraise descend trop, elle abîme la piste. Si elle ne descend pas assez, deux pistes restent collées. Et une erreur de fichier ou de réglage peut casser un outil.</p></div>
+<div><h2>Ma solution</h2><p>J’ai conçu UndA pour guider ces étapes dans l’ordre. Le programme relève la surface, adapte la profondeur au relief, puis vérifie que tout est prêt avant de lancer la machine.</p></div>
+</div></section>
+<section class="bande">
+<h2>Comment ça marche</h2>
+<ol class="trajet"><li><b>Ouvrir la carte</b><span>Le fichier est lu et contrôlé.</span></li><li><b>Relever la surface</b><span>Une sonde mesure la hauteur du cuivre.</span></li><li><b>Adapter la profondeur</b><span>Le tracé suit le relief de la plaque.</span></li><li><b>Lancer</b><span>La pince doit être retirée, sinon le départ est refusé.</span></li></ol>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Ce qui est vérifié</h2><div class="preuve"><p class="chiffre">30 sur 31</p><p>contrôles réussis sur la vraie CNC, le 26 décembre 2026 (version 2.2.0). La machine bougeait à vide, broche arrêtée.</p><div class="points" role="img" aria-label="30 contrôles réussis, 1 manqué"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="manque"></i></div><p>Le contrôle manqué : après un appui long, l’arrêt s’est affiché 4,13 mm plus loin, pour une limite fixée à 4 mm.</p></div></div>
+<div><h2>Ce qui reste à prouver</h2><ul class="points-cles"><li>Pas encore de gravure ni de relevé de surface sur la vraie machine avec cette version.</li><li>Le relevé automatique et le zoom, ajoutés ensuite, ont été essayés seulement sur une CNC virtuelle.</li></ul></div>
+</div></section>
+<section class="bande"><div class="deux">
+<div><h2>Ce que j’ai appris</h2><ul class="points-cles"><li>Des déplacements semblaient ne pas marcher. En réalité, le programme les refusait par sécurité, mais le message était presque invisible. La raison s’affiche maintenant à côté des boutons.</li><li>Un refus sans explication ressemble à une panne. C’est aussi un défaut à corriger.</li><li>Mes essais de gravure ont montré des plaques bombées, une fraise cassée et des profondeurs à revoir. Chaque essai sert au suivant.</li></ul></div>
+<div><h2>Outils utilisés</h2><ul class="outils"><li>Python</li><li>G-code</li><li>GRBL 1.1</li><li>Linux</li></ul><div class="boutons"><a class="bouton plein" href="https://github.com/mbale369/Projet_UndA">Voir le code sur GitHub</a></div></div>
+</div></section>
+<section class="bande contact appel"><h2>Un besoin semblable ?</h2><p>Racontez-moi votre problème, même en quelques lignes.</p><div class="boutons"><a class="bouton plein" href="../index.html#contact">M’écrire</a></div></section>
+<nav class="bande suite clair" aria-label="Autres projets"><a href="systempulse.html">Précédent : SystemPulse</a><a href="onixa.html">Suivant : OniXa</a></nav>
+</main>
+<footer class="pied">
+<span class="nom">Kambale Kiunda Jospin</span>
+<a href="https://www.youtube.com/@kiunda3">YouTube</a>
+<a href="https://www.linkedin.com/in/kiunda-kambale-155a9b26a/">LinkedIn</a>
+<a href="https://www.tiktok.com/@kiunda3">TikTok</a>
+<a href="https://x.com/KiundaK">X</a>
+<a href="https://github.com/mbale369">GitHub</a>
+</footer>
+</body>
+</html>

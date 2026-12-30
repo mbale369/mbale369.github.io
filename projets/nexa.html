@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NeXa | Kambale Kiunda Jospin</title>
+<meta name="description" content="NeXa relie des appareils par radio, sans Internet, avec des messages chiffrés, un terminal de contrôle et une application.">
+<link rel="canonical" href="https://mbale369.github.io/projets/nexa.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="NeXa | Kambale Kiunda Jospin">
+<meta property="og:description" content="NeXa relie des appareils par radio, sans Internet, avec des messages chiffrés, un terminal de contrôle et une application.">
+<meta property="og:url" content="https://mbale369.github.io/projets/nexa.html">
+<meta property="og:image" content="https://mbale369.github.io/assets/img/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101011">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ubuntu-kiunda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+<a class="marque" href="../index.html">Kambale Kiunda Jospin</a>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html#projets">Projets</a></li>
+<li><a href="../index.html#videos">Vidéos</a></li>
+<li><a href="../index.html#a-propos">À propos</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="contenu">
+<section class="bande fiche-tete">
+<a class="retour" href="../index.html#projets">Tous les projets</a>
+<h1>NeXa</h1>
+<p class="resume">NeXa permet à des appareils éloignés de se parler par radio, sans Internet. Un terminal, le Ranger, et une application montrent ensuite lesquels répondent.</p>
+<span class="etat cours">En cours, testé sur ordinateur</span><span class="prive">Projet privé, aperçu</span>
+<p class="note-privee"><strong>Ce projet est privé.</strong> Cette page donne seulement une idée du résultat. Le code, les plans et les détails techniques ne sont pas publiés.</p><figure class="grande"><img src="../assets/img/nexa.webp" width="1000" height="750" alt="Rendu 3D de la carte NeXa Ranger, avec son ESP32 et ses modules" fetchpriority="high"><figcaption>Aperçu en 3D du terminal Ranger.</figcaption></figure><figure class="grande"><img src="../assets/img/nexa-app.webp" width="1104" height="734" alt="Trois écrans de l’application NeXa : accueil, liste des équipements et recherche" loading="lazy"><figcaption>L’application, avec des appareils simulés.</figcaption></figure>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Le problème</h2><p>Un capteur, un feu ou un lecteur se trouve parfois trop loin du Wi-Fi. Par radio, un message peut se perdre, arriver deux fois ou être écouté par quelqu’un d’autre.</p></div>
+<div><h2>Ma solution</h2><p>J’ai conçu un réseau commun à plusieurs de mes projets. Chaque message est chiffré, c’est-à-dire illisible sans la bonne clé. Si la passerelle est trop loin, d’autres appareils servent de relais.</p></div>
+</div></section>
+<section class="bande">
+<h2>Comment ça marche</h2>
+<ol class="trajet"><li><b>Chiffrer</b><span>Le message devient illisible pour les autres.</span></li><li><b>Relayer</b><span>Un ou deux appareils le font avancer.</span></li><li><b>Confirmer</b><span>Le destinataire répond qu’il l’a reçu.</span></li><li><b>Contrôler</b><span>Le Ranger liste les appareils qui répondent.</span></li></ol>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Ce qui est vérifié</h2><div class="preuve"><p class="chiffre">100 appareils</p><p>simulés sur ordinateur ont échangé avec la passerelle : en direct, puis avec un et deux relais.</p><p>Le programme se compile aussi pour les deux modèles d’ESP32 visés.</p></div></div>
+<div><h2>Ce qui reste à prouver</h2><ul class="points-cles"><li>Le débit et la portée par radio ne sont pas encore mesurés.</li><li>Le chiffrement n’a pas été contrôlé par un spécialiste extérieur.</li><li>L’application n’a pas encore passé tous ses essais avec de vrais appareils.</li></ul></div>
+</div></section>
+<section class="bande contact appel"><h2>Envie d’en savoir plus ?</h2><p>Écrivez-moi. Je vous dirai ce que je peux partager, et ce que je peux adapter à votre besoin.</p><div class="boutons"><a class="bouton plein" href="../index.html#contact">M’écrire</a></div></section>
+<nav class="bande suite clair" aria-label="Autres projets"><a href="onixa.html">Précédent : OniXa</a><a href="ishango-power.html">Suivant : Ishango Power</a></nav>
+</main>
+<footer class="pied">
+<span class="nom">Kambale Kiunda Jospin</span>
+<a href="https://www.youtube.com/@kiunda3">YouTube</a>
+<a href="https://www.linkedin.com/in/kiunda-kambale-155a9b26a/">LinkedIn</a>
+<a href="https://www.tiktok.com/@kiunda3">TikTok</a>
+<a href="https://x.com/KiundaK">X</a>
+<a href="https://github.com/mbale369">GitHub</a>
+</footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trafic Light | Kambale Kiunda Jospin</title>
+<meta name="description" content="Trafic Light : étude de feux tricolores avec décompte. Cartes électroniques, programme ESP32, boîtier 3D et démonstration du cycle.">
+<link rel="canonical" href="https://mbale369.github.io/projets/trafic-light.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Trafic Light | Kambale Kiunda Jospin">
+<meta property="og:description" content="Trafic Light : étude de feux tricolores avec décompte. Cartes électroniques, programme ESP32, boîtier 3D et démonstration du cycle.">
+<meta property="og:url" content="https://mbale369.github.io/projets/trafic-light.html">
+<meta property="og:image" content="https://mbale369.github.io/assets/img/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101011">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ubuntu-kiunda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+<a class="marque" href="../index.html">Kambale Kiunda Jospin</a>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html#projets">Projets</a></li>
+<li><a href="../index.html#videos">Vidéos</a></li>
+<li><a href="../index.html#a-propos">À propos</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="contenu">
+<section class="bande fiche-tete">
+<a class="retour" href="../index.html#projets">Tous les projets</a>
+<h1>Trafic Light</h1>
+<p class="resume">Des feux de carrefour qui montrent les secondes restantes. Le projet réunit les cartes, le programme et le boîtier. Il est encore à l’étude.</p>
+<span class="etat etude">Étude, pas encore construite</span>
+<div class="trio feu"><figure><img src="../assets/img/trafic-feu.webp" width="800" height="1133" alt="Rendu 3D du feu vu de trois quarts" fetchpriority="high"><figcaption>Le feu et ses trois visières.</figcaption></figure><figure><img src="../assets/img/trafic-eclate.webp" width="1000" height="1000" alt="Rendu 3D des pièces du feu séparées" loading="lazy"><figcaption>Les pièces séparées.</figcaption></figure><figure><img src="../assets/img/trafic-carte.webp" width="1100" height="1100" alt="Rendu 3D de la carte électronique de commande" loading="lazy"><figcaption>La carte de commande.</figcaption></figure></div><p><small>Toutes ces images sont des rendus 3D de la conception, pas des photos.</small></p><figure class="grande"><img src="../assets/img/trafic-boitier.webp" width="1100" height="917" alt="Rendu 3D du boîtier transparent ouvert, avec ses cartes électroniques" loading="lazy"><figcaption>Le boîtier, rendu transparent pour montrer les cartes à l’intérieur.</figcaption></figure>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Le problème</h2><p>À un carrefour, deux directions ne doivent jamais être vertes en même temps. Il faut garder cette règle même si une carte tombe en panne ou si la liaison radio se coupe.</p></div>
+<div><h2>Ma solution</h2><p>J’étudie deux installations. La première place quatre feux aux entrées, avec une carte qui coordonne les autres. La seconde réunit les quatre faces au centre du carrefour.</p></div>
+</div></section>
+<section class="bande">
+<h2>Comment ça marche</h2>
+<ol class="trajet"><li><b>La carte principale décide</b><span>Elle suit le cycle et partage l’heure.</span></li><li><b>La radio transmet</b><span>Chaque feu reçoit son ordre.</span></li><li><b>Le feu contrôle</b><span>Une sortie anormale est détectée.</span></li><li><b>En cas de panne</b><span>Le feu isolé passe au jaune clignotant.</span></li></ol>
+</section>
+<section class="bande" id="demo" hidden>
+<h2>Essayez le cycle</h2>
+<p>Deux directions passent ensemble, puis laissent la place aux deux autres. Le temps est accéléré six fois. C’est une illustration du principe.</p>
+<div class="demo"><svg id="carrefour" viewBox="0 0 480 360" fill="none" role="img" aria-label="Carrefour avec quatre feux à décompte"></svg>
+<div><output id="phase"></output><div class="boutons"><button class="bouton plein" id="lire" type="button">Lecture</button><button class="bouton" id="suivante" type="button">Étape suivante</button><button class="bouton" id="debut" type="button">Recommencer</button></div></div></div>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Ce qui est vérifié</h2><div class="preuve"><p class="chiffre">8 sur 8</p><p>séries de tests du programme réussies sur ordinateur. Elles rejouent des pannes de carte, des pertes de radio et la reprise.</p><div class="bandeau" role="img" aria-label="Cycle de 132 secondes : 60 secondes Est-Ouest, 6 secondes de jaune, 60 secondes Nord-Sud, 6 secondes de jaune"><span class="eo">Est–Ouest, 60 s</span><span class="jaune">6</span><span class="ns">Nord–Sud, 60 s</span><span class="jaune">6</span></div></div></div>
+<div><h2>Ce qui reste à prouver</h2><ul class="points-cles"><li>Aucun essai sur un vrai carrefour. Le matériel n’est pas encore validé.</li><li>Ce n’est pas un équipement routier homologué.</li></ul></div>
+</div></section>
+<section class="bande"><div class="deux">
+<div><h2>Ce que j’ai appris</h2><ul class="points-cles"><li>Une première version pouvait laisser un feu sans réponse claire après une perte de radio. Le jaune clignotant autonome règle ce cas dans les tests.</li><li>La panne se prépare avant le fonctionnement normal, pas après.</li></ul></div>
+<div><h2>Outils utilisés</h2><ul class="outils"><li>ESP32</li><li>C++</li><li>KiCad</li><li>FreeCAD</li><li>Blender</li><li>Radio LoRa</li></ul><p>Le code de ce projet n’est pas public. Pour en parler, <a href="../index.html#contact">contactez-moi</a>.</p></div>
+</div></section>
+<section class="bande contact appel"><h2>Un besoin semblable ?</h2><p>Racontez-moi votre problème, même en quelques lignes.</p><div class="boutons"><a class="bouton plein" href="../index.html#contact">M’écrire</a></div></section>
+<nav class="bande suite clair" aria-label="Autres projets"><a href="fika.html">Précédent : FIKA</a><a href="systempulse.html">Suivant : SystemPulse</a></nav>
+</main>
+<footer class="pied">
+<span class="nom">Kambale Kiunda Jospin</span>
+<a href="https://www.youtube.com/@kiunda3">YouTube</a>
+<a href="https://www.linkedin.com/in/kiunda-kambale-155a9b26a/">LinkedIn</a>
+<a href="https://www.tiktok.com/@kiunda3">TikTok</a>
+<a href="https://x.com/KiundaK">X</a>
+<a href="https://github.com/mbale369">GitHub</a>
+</footer>
+<script src="../assets/js/carrefour.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OniXa | Kambale Kiunda Jospin</title>
+<meta name="description" content="OniXa suit les mains, le visage et la posture avec une simple caméra, sur PC et Android, sans envoyer d’image sur Internet.">
+<link rel="canonical" href="https://mbale369.github.io/projets/onixa.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="OniXa | Kambale Kiunda Jospin">
+<meta property="og:description" content="OniXa suit les mains, le visage et la posture avec une simple caméra, sur PC et Android, sans envoyer d’image sur Internet.">
+<meta property="og:url" content="https://mbale369.github.io/projets/onixa.html">
+<meta property="og:image" content="https://mbale369.github.io/assets/img/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101011">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ubuntu-kiunda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+<a class="marque" href="../index.html">Kambale Kiunda Jospin</a>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html#projets">Projets</a></li>
+<li><a href="../index.html#videos">Vidéos</a></li>
+<li><a href="../index.html#a-propos">À propos</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="contenu">
+<section class="bande fiche-tete">
+<a class="retour" href="../index.html#projets">Tous les projets</a>
+<h1>OniXa</h1>
+<p class="resume">OniXa repère les mains, le visage et la posture avec une simple caméra. On peut tourner un bouton ou régler une lampe à l’écran, sans rien toucher.</p>
+<span class="etat prototype">Prototype qui fonctionne</span>
+<figure class="grande"><img src="../assets/img/onixa.webp" width="1280" height="760" alt="Main suivie par OniXa et lampe virtuelle orange" fetchpriority="high"><figcaption>Pincer les doigts, puis bouger la main : la lampe virtuelle change de lumière et de couleur.</figcaption></figure><div class="duo"><figure class="entier"><img src="../assets/img/onixa-bouton.webp" width="1200" height="760" alt="Main suivie et bouton rotatif virtuel" loading="lazy"><figcaption>Le bouton tourne avec la main.</figcaption></figure><figure class="entier"><img src="../assets/img/onixa-accueil.webp" width="1200" height="760" alt="Accueil d’OniXa avec ses huit expériences" loading="lazy"><figcaption>L’accueil et les huit expériences.</figcaption></figure></div>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Le problème</h2><p>Beaucoup d’applications de caméra envoient leurs images sur Internet. Pour un visage ou une pièce de la maison, c’est gênant. Je voulais voir ce qu’un ordinateur ou un téléphone peut faire seul.</p></div>
+<div><h2>Ma solution</h2><p>J’ai conçu une application pour PC et une autre pour Android. Les images restent dans la mémoire vive, le temps du calcul. Elles ne sont ni enregistrées ni envoyées.</p></div>
+</div></section>
+<section class="bande">
+<h2>Comment ça marche</h2>
+<ol class="trajet"><li><b>La caméra filme</b><span>L’image reste sur l’appareil.</span></li><li><b>Le modèle cherche</b><span>Il place des points sur la main ou le visage.</span></li><li><b>Le geste est compris</b><span>Pincement, rotation ou déplacement.</span></li><li><b>L’écran réagit</b><span>Le bouton ou la lampe suit la main.</span></li></ol>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Ce qui est vérifié</h2><div class="preuve"><p class="chiffre">487 images</p><p>analysées avec une vraie main devant la webcam. Le résultat avait 60 ms de retard en général, et 121 ms au maximum.</p><p>L’application Android a aussi été essayée sur un Pixel 8.</p></div></div>
+<div><h2>Ce qui reste à prouver</h2><ul class="points-cles"><li>La lampe est virtuelle : elle s’affiche à l’écran.</li><li>La justesse des gestes n’est pas encore mesurée.</li></ul><p class="avis"><strong>Le mode Vigilance est un prototype de recherche.</strong> Il s’essaie à l’arrêt. Il n’est pas validé comme dispositif de sécurité et ne détecte pas la fatigue.</p></div>
+</div></section>
+<section class="bande"><div class="deux">
+<div><h2>Ce que j’ai appris</h2><ul class="points-cles"><li>Sur le téléphone, la main clignotait. Le programme effaçait un résultat après 150 ms, alors que le calcul en prenait déjà environ 90.</li><li>J’ai allongé ce délai à 400 ms. Lors de la vérification, aucun résultat n’a été effacé trop tôt.</li></ul></div>
+<div><h2>Outils utilisés</h2><ul class="outils"><li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>Java</li><li>CameraX</li><li>Android</li></ul><p>Le code de ce projet n’est pas public. Pour en parler, <a href="../index.html#contact">contactez-moi</a>.</p></div>
+</div></section>
+<section class="bande contact appel"><h2>Un besoin semblable ?</h2><p>Racontez-moi votre problème, même en quelques lignes.</p><div class="boutons"><a class="bouton plein" href="../index.html#contact">M’écrire</a></div></section>
+<nav class="bande suite clair" aria-label="Autres projets"><a href="unda.html">Précédent : UndA</a><a href="nexa.html">Suivant : NeXa</a></nav>
+</main>
+<footer class="pied">
+<span class="nom">Kambale Kiunda Jospin</span>
+<a href="https://www.youtube.com/@kiunda3">YouTube</a>
+<a href="https://www.linkedin.com/in/kiunda-kambale-155a9b26a/">LinkedIn</a>
+<a href="https://www.tiktok.com/@kiunda3">TikTok</a>
+<a href="https://x.com/KiundaK">X</a>
+<a href="https://github.com/mbale369">GitHub</a>
+</footer>
+</body>
+</html>

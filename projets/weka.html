@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WeKa | Kambale Kiunda Jospin</title>
+<meta name="description" content="WeKa, une sorte de GitHub local : gardez toutes les versions de vos projets sur votre propre disque, sans compte ni Internet.">
+<link rel="canonical" href="https://mbale369.github.io/projets/weka.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="WeKa | Kambale Kiunda Jospin">
+<meta property="og:description" content="WeKa, une sorte de GitHub local : gardez toutes les versions de vos projets sur votre propre disque, sans compte ni Internet.">
+<meta property="og:url" content="https://mbale369.github.io/projets/weka.html">
+<meta property="og:image" content="https://mbale369.github.io/assets/img/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101011">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ubuntu-kiunda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+<a class="marque" href="../index.html">Kambale Kiunda Jospin</a>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html#projets">Projets</a></li>
+<li><a href="../index.html#videos">Vidéos</a></li>
+<li><a href="../index.html#a-propos">À propos</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="contenu">
+<section class="bande fiche-tete">
+<a class="retour" href="../index.html#projets">Tous les projets</a>
+<h1>WeKa</h1>
+<p class="resume">projet_final, projet_final2, projet_VRAI_final… WeKa remplace ces copies par un historique clair. C’est une sorte de GitHub local : vos fichiers restent chez vous.</p>
+<span class="etat publie">Version d’essai publiée</span>
+<figure class="grande"><img src="../assets/img/weka.webp" width="1200" height="800" alt="Accueil de WeKa avec trois projets d’exemple" fetchpriority="high"><figcaption>L’accueil de WeKa, avec des projets d’exemple.</figcaption></figure><figure class="grande"><img src="../assets/img/weka-historique.webp" width="1105" height="600" alt="Historique de WeKa : deux versions, et la ligne modifiée entre les deux" loading="lazy"><figcaption>L’historique d’un dossier de test. Chaque version montre ce qui a changé : en rouge l’ancien texte, en vert le nouveau.</figcaption></figure>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Le problème</h2><p>Un disque tombe en panne, un fichier est écrasé, et des semaines de travail disparaissent. GitHub aide, mais il faut un compte et Internet. Et il refuse les fichiers de plus de 100 Mio, ce qui bloque vite une vidéo ou un modèle 3D.</p></div>
+<div><h2>Ma solution</h2><p>J’ai conçu une application qui enregistre une version en un clic, sur l’ordinateur puis sur un disque externe. Pour revenir en arrière, elle crée un nouveau dossier. Elle ne remplace jamais vos fichiers.</p></div>
+</div></section>
+<section class="bande">
+<h2>Comment ça marche</h2>
+<ol class="trajet"><li><b>Brancher le disque</b><span>WeKa le détecte et le reconnaît grâce à une signature.</span></li><li><b>Ajouter un dossier</b><span>N’importe quel dossier devient un projet suivi.</span></li><li><b>Enregistrer une version</b><span>Vous notez le changement, WeKa garde la copie.</span></li><li><b>Revenir en arrière</b><span>L’ancienne version arrive dans un dossier neuf.</span></li></ol>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Ce qui est vérifié</h2><div class="preuve"><p class="chiffre">12 Mio</p><p>de plus pour la deuxième version d’un fichier de 200 Mio, dont 1 Mio avait changé. Un Mio vaut environ un million d’octets.</p><div class="barres"><div>Première version : 200 Mio<div class="barre"></div></div><div>Deuxième version : 12 Mio de plus<div class="barre fort six"></div></div></div><p>Lors des essais, les fichiers restaurés étaient identiques aux originaux, octet par octet.</p></div></div>
+<div><h2>Ce qui reste à prouver</h2><ul class="points-cles"><li>Testé sur Ubuntu 26.10 avec un disque simulé, jamais encore avec un vrai disque externe.</li><li>Windows et Mac ne sont pas encore pris en charge.</li><li>WeKa est expérimental. Gardez toujours une deuxième copie ailleurs.</li></ul></div>
+</div></section>
+<section class="bande"><div class="deux">
+<div><h2>Ce que j’ai appris</h2><ul class="points-cles"><li>Un projet ou un disque piégé pouvait faire lancer une commande par le programme. Les réglages sont maintenant contrôlés avant chaque opération, et ces attaques sont devenues des tests.</li><li>Une sauvegarde doit aussi se méfier de ce qu’elle lit.</li></ul></div>
+<div><h2>Outils utilisés</h2><ul class="outils"><li>Rust</li><li>Tauri</li><li>React</li><li>TypeScript</li><li>Git</li><li>Kopia</li><li>MCP</li></ul><div class="boutons"><a class="bouton plein" href="https://github.com/mbale369/Projet_WeKa">Voir et télécharger sur GitHub</a></div></div>
+</div></section>
+<section class="bande contact appel"><h2>Un besoin semblable ?</h2><p>Racontez-moi votre problème, même en quelques lignes.</p><div class="boutons"><a class="bouton plein" href="../index.html#contact">M’écrire</a></div></section>
+<nav class="bande suite clair" aria-label="Autres projets"><a href="incubateur.html">Précédent : Incubateur</a><a href="fika.html">Suivant : FIKA</a></nav>
+</main>
+<footer class="pied">
+<span class="nom">Kambale Kiunda Jospin</span>
+<a href="https://www.youtube.com/@kiunda3">YouTube</a>
+<a href="https://www.linkedin.com/in/kiunda-kambale-155a9b26a/">LinkedIn</a>
+<a href="https://www.tiktok.com/@kiunda3">TikTok</a>
+<a href="https://x.com/KiundaK">X</a>
+<a href="https://github.com/mbale369">GitHub</a>
+</footer>
+</body>
+</html>

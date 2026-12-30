@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Incubateur | Kambale Kiunda Jospin</title>
+<meta name="description" content="Un incubateur de 560 œufs étudié par simulation : température, humidité, air et régulation, avant toute fabrication.">
+<link rel="canonical" href="https://mbale369.github.io/projets/incubateur.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Incubateur | Kambale Kiunda Jospin">
+<meta property="og:description" content="Un incubateur de 560 œufs étudié par simulation : température, humidité, air et régulation, avant toute fabrication.">
+<meta property="og:url" content="https://mbale369.github.io/projets/incubateur.html">
+<meta property="og:image" content="https://mbale369.github.io/assets/img/apercu.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#101011">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/ubuntu-kiunda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<header class="tete">
+<a class="marque" href="../index.html">Kambale Kiunda Jospin</a>
+<nav aria-label="Menu principal"><ul>
+<li><a href="../index.html#projets">Projets</a></li>
+<li><a href="../index.html#videos">Vidéos</a></li>
+<li><a href="../index.html#a-propos">À propos</a></li>
+<li><a href="../index.html#contact">Contact</a></li>
+</ul></nav>
+</header>
+<main id="contenu">
+<section class="bande fiche-tete">
+<a class="retour" href="../index.html#projets">Tous les projets</a>
+<h1>Incubateur</h1>
+<p class="resume">Un incubateur garde des œufs au chaud jusqu’à l’éclosion. Celui-ci est prévu pour 560 œufs. Pour l’instant, il existe seulement dans l’ordinateur.</p>
+<span class="etat etude">Étude, pas encore construite</span>
+<div class="duo"><figure class="entier"><img src="../assets/img/incubateur.webp" width="900" height="1181" alt="Rendu 3D de l’incubateur en bois avec ses cinq plateaux" fetchpriority="high"><figcaption>Rendu 3D : la caisse et ses cinq plateaux.</figcaption></figure><figure class="entier"><img src="../assets/img/incubateur-coupe.webp" width="700" height="1235" alt="Coupe de l’incubateur avec les plateaux inclinés" loading="lazy"><figcaption>Vue de côté : les plateaux s’inclinent pour retourner les œufs.</figcaption></figure></div><figure class="grande"><img src="../assets/img/incubateur-air.webp" width="1200" height="698" alt="Maquette 3D interactive montrant le trajet de l’air dans l’incubateur" loading="lazy"><figcaption>La maquette interactive. Les valeurs affichées sont calculées, pas mesurées.</figcaption></figure>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Le problème</h2><p>Quelques degrés de trop peuvent faire perdre une couvée. Découvrir ce défaut après avoir construit la caisse coûte du bois, du temps et des œufs.</p></div>
+<div><h2>Ma solution</h2><p>J’ai commencé par un jumeau numérique : une copie de l’incubateur en équations. Il calcule la température, l’humidité et le CO₂. On peut ainsi essayer une panne ou une porte ouverte sans risque.</p></div>
+</div></section>
+<section class="bande">
+<h2>Comment ça marche</h2>
+<ol class="trajet"><li><b>Décrire la caisse</b><span>Dimensions, bois, air et œufs.</span></li><li><b>Calculer</b><span>Chaleur, humidité et CO₂ au fil du temps.</span></li><li><b>Réguler</b><span>La commande ajuste le chauffage.</span></li><li><b>Comparer</b><span>Chaque réglage passe les mêmes scénarios.</span></li></ol>
+</section>
+<section class="bande clair"><div class="deux">
+<div><h2>Ce qui est vérifié</h2><div class="preuve"><p class="chiffre">40,2 à 38,5 °C</p><p>C’est la baisse du pic de température de l’air après correction de la commande, dans la simulation. La cible est de 37,5 °C.</p><p>Sur 27 scénarios de deux heures, les 27 finissent à moins de 0,1 °C de la cible. Avant la correction, aucun n’y arrivait.</p></div></div>
+<div><h2>Ce qui reste à prouver</h2><ul class="points-cles"><li>Tout vient de calculs. Aucune mesure réelle et aucun prototype pour le moment.</li><li>Le chauffage, le bois et l’humidité devront être vérifiés par un professionnel avant la fabrication.</li></ul></div>
+</div></section>
+<section class="bande"><div class="deux">
+<div><h2>Ce que j’ai appris</h2><ul class="points-cles"><li>Un calcul de l’air, porte ouverte, donnait de belles images. Mais la chaleur ne s’équilibrait pas : 32 à 51 % d’écart. Je l’ai rejeté, puis j’ai corrigé les conditions du calcul.</li><li>Une belle image ne prouve rien. C’est le bilan qui compte.</li></ul></div>
+<div><h2>Outils utilisés</h2><ul class="outils"><li>Python</li><li>NumPy</li><li>OpenFOAM</li><li>FreeCAD</li><li>PID, LQR et MPC</li><li>Réseaux de neurones</li></ul><p>Le code de ce projet n’est pas public. Pour en parler, <a href="../index.html#contact">contactez-moi</a>.</p></div>
+</div></section>
+<section class="bande contact appel"><h2>Un besoin semblable ?</h2><p>Racontez-moi votre problème, même en quelques lignes.</p><div class="boutons"><a class="bouton plein" href="../index.html#contact">M’écrire</a></div></section>
+<nav class="bande suite clair" aria-label="Autres projets"><a href="ishango-power.html">Précédent : Ishango Power</a><a href="weka.html">Suivant : WeKa</a></nav>
+</main>
+<footer class="pied">
+<span class="nom">Kambale Kiunda Jospin</span>
+<a href="https://www.youtube.com/@kiunda3">YouTube</a>
+<a href="https://www.linkedin.com/in/kiunda-kambale-155a9b26a/">LinkedIn</a>
+<a href="https://www.tiktok.com/@kiunda3">TikTok</a>
+<a href="https://x.com/KiundaK">X</a>
+<a href="https://github.com/mbale369">GitHub</a>
+</footer>
+</body>
+</html>
